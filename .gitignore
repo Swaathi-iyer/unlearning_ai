@@ -1,0 +1,9 @@
+*.pt
+*.pth
+*.zip
+*.nii
+*.nii.gz
+*.png
+__pycache__/
+.ipynb_checkpoints/
+checkpoints/

@@ -1,0 +1,15 @@
+# Multi-site prostate MRI (Member B). Recipe is shared by originals and oracles.
+name: prostate
+csv: data/prostate_split.csv
+root: /tmp/prostate-6site          # where the notebook extracts prostate-6site.zip
+classes: 1
+image_size: 256
+encoder_weights: imagenet
+
+# Fixed in week 2 from the seed-0 pilot (val Dice plateau). Never change after that.
+epochs: null
+
+batch_size: 16
+lr: 3.0e-4
+weight_decay: 1.0e-4
+num_workers: 2
